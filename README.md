@@ -139,4 +139,6 @@ Each of the 160 starting boards, and each of the 999 daily remixes, has exactly 
 
 ## License and attribution
 
-The original code and tools use [PolyForm Noncommercial 1.0.0](licenses/PolyForm-Noncommercial-1.0.0.md). The original artwork, puzzles, game text, screenshots and documentation use [CC BY-NC 4.0](licenses/CC-BY-NC-4.0.txt). The original author can be contacted through this repository for attribution. [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+The [MIT License](LICENSE) covers all original work in Prism Sudoku, including the source and compiled code, tools, artwork, music, puzzles, text, screenshots and documentation.
+
+[Third-party components](THIRD_PARTY_NOTICES.md) retain their own licenses.
